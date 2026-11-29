@@ -810,7 +810,7 @@ export default function TrafficHarvesterView({ showToast }: TrafficHarvesterView
                 type="url"
                 value={probeWebhookUrl}
                 onChange={(e) => setProbeWebhookUrl(e.target.value)}
-                placeholder="Insert your project endpoint URL (e.g. https://your-rag-app.com/chat)"
+                placeholder="e.g. https://your-app.com/chat"
                 className="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-slate-200 font-mono outline-none focus:border-amber-500"
               />
               <input

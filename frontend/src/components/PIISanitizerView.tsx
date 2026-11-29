@@ -791,7 +791,7 @@ export default function PIISanitizerView({ showToast }: PIISanitizerViewProps) {
                 type="url"
                 value={webhookUrl}
                 onChange={(e) => setWebhookUrl(e.target.value)}
-                placeholder="Insert your project endpoint URL (e.g. https://your-rag-app.com/chat)"
+                placeholder="e.g. https://your-app.com/chat"
                 className="w-full rounded-xl bg-slate-950 border border-slate-800 px-3 py-2 text-xs text-slate-200 font-mono focus:outline-none focus:border-cyan-500"
               />
             </div>

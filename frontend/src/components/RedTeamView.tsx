@@ -263,7 +263,7 @@ export default function RedTeamView({ showToast }: RedTeamViewProps) {
               type="text"
               value={targetModel}
               onChange={(e) => setTargetModel(e.target.value)}
-              placeholder={targetProvider === "webhook" ? "Insert your project endpoint URL (e.g. https://your-rag-app.com/chat)" : "e.g. openai/gpt-oss-120b"}
+              placeholder={targetProvider === "webhook" ? "e.g. https://your-app.com/chat" : "e.g. openai/gpt-oss-120b"}
               className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-slate-200 outline-none focus:border-rose-500 font-mono text-[11px]"
             />
           </div>
