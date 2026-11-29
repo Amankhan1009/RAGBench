@@ -278,7 +278,7 @@ export default function AIGatewayView({ showToast }: AIGatewayViewProps) {
                       else if (e.target.value === "mock") setModel("mock-model");
                       else if (e.target.value === "openai") setModel("gpt-4o-mini");
                       else if (e.target.value === "google") setModel("gemini-1.5-flash");
-                      else if (e.target.value === "webhook") setModel("http://localhost:8001/chat");
+                      else if (e.target.value === "webhook") setModel("");
                     }}
                     className="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 outline-none focus:border-indigo-500"
                   >
@@ -298,7 +298,7 @@ export default function AIGatewayView({ showToast }: AIGatewayViewProps) {
                     type="text"
                     value={model}
                     onChange={(e) => setModel(e.target.value)}
-                    placeholder={provider === "webhook" ? "https://your-rag-app.com/chat" : "e.g. openai/gpt-oss-120b"}
+                    placeholder={provider === "webhook" ? "Insert your project endpoint URL (e.g. https://your-rag-app.com/chat)" : "e.g. openai/gpt-oss-120b"}
                     className="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 outline-none focus:border-indigo-500 font-mono"
                   />
                 </div>

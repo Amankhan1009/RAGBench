@@ -46,7 +46,7 @@ export default function TrafficHarvesterView({ showToast }: TrafficHarvesterView
   // Simulation modal state
   const [showSimulateModal, setShowSimulateModal] = useState(false);
   const [simulating, setSimulating] = useState(false);
-  const [probeWebhookUrl, setProbeWebhookUrl] = useState("http://localhost:8001/chat-buggy");
+  const [probeWebhookUrl, setProbeWebhookUrl] = useState("");
   const [probeQuery, setProbeQuery] = useState("Where was Acme Corp founded?");
 
   const loadData = useCallback(async () => {
@@ -810,7 +810,7 @@ export default function TrafficHarvesterView({ showToast }: TrafficHarvesterView
                 type="url"
                 value={probeWebhookUrl}
                 onChange={(e) => setProbeWebhookUrl(e.target.value)}
-                placeholder="http://localhost:8001/chat-buggy"
+                placeholder="Insert your project endpoint URL (e.g. https://your-rag-app.com/chat)"
                 className="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-slate-200 font-mono outline-none focus:border-amber-500"
               />
               <input

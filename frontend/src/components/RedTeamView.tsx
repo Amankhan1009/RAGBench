@@ -241,7 +241,7 @@ export default function RedTeamView({ showToast }: RedTeamViewProps) {
                 if (e.target.value === "google") setTargetModel("gemini-2.5-flash");
                 if (e.target.value === "openai") setTargetModel("gpt-4o-mini");
                 if (e.target.value === "anthropic") setTargetModel("claude-3-5-sonnet-20241022");
-                if (e.target.value === "webhook") setTargetModel("http://localhost:8001/chat");
+                if (e.target.value === "webhook") setTargetModel("");
                 if (e.target.value === "mock") setTargetModel("mock-model");
               }}
               className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-slate-200 outline-none focus:border-rose-500"
@@ -263,7 +263,7 @@ export default function RedTeamView({ showToast }: RedTeamViewProps) {
               type="text"
               value={targetModel}
               onChange={(e) => setTargetModel(e.target.value)}
-              placeholder={targetProvider === "webhook" ? "https://your-rag-app.com/chat" : "e.g. openai/gpt-oss-120b"}
+              placeholder={targetProvider === "webhook" ? "Insert your project endpoint URL (e.g. https://your-rag-app.com/chat)" : "e.g. openai/gpt-oss-120b"}
               className="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-slate-200 outline-none focus:border-rose-500 font-mono text-[11px]"
             />
           </div>

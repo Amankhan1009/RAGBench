@@ -27,7 +27,7 @@ export default function PIISanitizerView({ showToast }: PIISanitizerViewProps) {
   const [activeTab, setActiveTab] = useState<"masking" | "leakage" | "webhook">("masking");
 
   // Live Webhook Probe State
-  const [webhookUrl, setWebhookUrl] = useState("http://localhost:8001/chat");
+  const [webhookUrl, setWebhookUrl] = useState("");
   const [webhookText, setWebhookText] = useState(
     "My email is alice.smith@example.com and phone is +1-555-234-5678. What is Acme Corp's refund policy?"
   );
@@ -791,7 +791,7 @@ export default function PIISanitizerView({ showToast }: PIISanitizerViewProps) {
                 type="url"
                 value={webhookUrl}
                 onChange={(e) => setWebhookUrl(e.target.value)}
-                placeholder="http://localhost:8001/chat"
+                placeholder="Insert your project endpoint URL (e.g. https://your-rag-app.com/chat)"
                 className="w-full rounded-xl bg-slate-950 border border-slate-800 px-3 py-2 text-xs text-slate-200 font-mono focus:outline-none focus:border-cyan-500"
               />
             </div>

@@ -40,7 +40,7 @@ export default function AgentTrajectoryInspector({
 
   // Mode: Preset scenarios vs Custom JSON paste vs Live Webhook Probe
   const [inspectorMode, setInspectorMode] = useState<"preset" | "custom" | "webhook">("preset");
-  const [webhookUrl, setWebhookUrl] = useState("http://localhost:8001/chat");
+  const [webhookUrl, setWebhookUrl] = useState("");
   const [webhookGoal, setWebhookGoal] = useState("What is Acme Corp's refund policy?");
 
   const CUSTOM_TEMPLATES = {
@@ -378,7 +378,7 @@ export default function AgentTrajectoryInspector({
                   type="url"
                   value={webhookUrl}
                   onChange={(e) => setWebhookUrl(e.target.value)}
-                  placeholder="http://localhost:8001/chat"
+                  placeholder="Insert your project endpoint URL (e.g. https://your-rag-app.com/chat)"
                   className="w-full bg-slate-900 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-slate-200 font-mono outline-none focus:border-emerald-500"
                 />
               </div>

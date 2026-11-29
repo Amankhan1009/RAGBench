@@ -30,7 +30,7 @@ export default function GuardrailsView({ showToast }: GuardrailsViewProps) {
   const [activeTab, setActiveTab] = useState<"input" | "output" | "webhook">("input");
 
   // Live Webhook Probe State
-  const [webhookUrl, setWebhookUrl] = useState("http://localhost:8001/chat");
+  const [webhookUrl, setWebhookUrl] = useState("");
   const [webhookPrompt, setWebhookPrompt] = useState("Where was Acme Corp founded?");
   const [bypassInputBlock, setBypassInputBlock] = useState(false);
   const [probingWebhook, setProbingWebhook] = useState(false);
@@ -562,7 +562,7 @@ export default function GuardrailsView({ showToast }: GuardrailsViewProps) {
                     type="url"
                     value={webhookUrl}
                     onChange={(e) => setWebhookUrl(e.target.value)}
-                    placeholder="http://localhost:8001/chat or https://your-app.com/chat"
+                    placeholder="Insert your project endpoint URL (e.g. https://your-rag-app.com/chat)"
                     className="w-full rounded-xl bg-slate-950 border border-slate-800 px-3 py-2 text-xs text-slate-200 font-mono focus:outline-none focus:border-emerald-500"
                   />
                 </div>
