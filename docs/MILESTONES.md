@@ -43,4 +43,13 @@
 | Phase 27 — Production Traffic Shadowing ("Golden Set Harvester") | **COMPLETED (v3.6)** | 2026-11-22 |
 | **Milestone v3.0 — Enterprise AI Security, Guardrails & LLM Gateway** | **COMPLETED** | 2026-11-22 |
 
+---
+
+### Future Scope: Milestone v4.0 — Two-Way Model Context Protocol (MCP) Integration *(Planned)*
+
+| Phase | Status | Scope |
+| :--- | :---: | :--- |
+| Phase 28 — RAGBench MCP Server (`stdio` & `/mcp` HTTP/SSE) | **PLANNED (v4.0)** | Expose `gateway_chat`, `check_guardrails`, `sanitize_pii`, `run_redteam`, and `get_ci_gate_status` as native MCP tools for Cursor, Claude Desktop, Windsurf, and Antigravity |
+| Phase 29 — External MCP Server Inspector, Tester & Red-Teamer | **PLANNED (v4.0)** | Connect to user-supplied remote MCP server URLs as an MCP client to discover/validate `tools/list` schemas, run interactive `tools/call` latency/functional tests, and scan for tool-poisoning, PII leakage, and guardrail violations |
+
 

@@ -1128,3 +1128,18 @@ Every core subsystem in RAGBench now supports testing **any live external HTTP/H
    - **Delete Controls (`🗑️`):** Delete buttons with confirmation dialogs are available on all Datasets, Experiments, BYOK API Keys, Team Members, and Shadow Traffic Samples.
 7. **Dark Mode & Light Mode:**
    - Use the **`☀️ Light / 🌙 Dark`** toggle in the Landing Page header or Dashboard header to switch between the **Obsidian + Emerald/Teal** Dark theme and the **Alabaster + Emerald/Teal** Light theme.
+
+---
+
+## 13. Future Scope — Milestone v4.0: Two-Way Model Context Protocol (MCP) Integration *(Planned)*
+
+Following the completion of Milestones v1.0–v3.0 (Phases 0–27), the planned **v4.0** roadmap introduces bidirectional **Model Context Protocol (MCP)** support:
+
+1. **Phase 28 — RAGBench as an MCP Server (`stdio` & Remote `/mcp` HTTP/SSE):**
+   - Exposes RAGBench's core evaluation, gateway, and security engines as native MCP tools (`gateway_chat`, `check_guardrails`, `sanitize_pii`, `run_redteam`, and `get_ci_gate_status`).
+   - Enables seamless integration from **Cursor, Claude Desktop, Windsurf, and Antigravity** either locally via `stdio` or remotely via a mounted FastAPI `/mcp` endpoint.
+2. **Phase 29 — External MCP Server Inspector, Tester & Security Red-Teamer:**
+   - Allows developers to plug in **their own remote MCP server URL** (Streamable HTTP / SSE with optional Bearer/custom headers) so RAGBench acts as an **MCP Client**.
+   - **Tool Discovery & Schema Validation (`tools/list`):** Automatically enumerates exposed MCP tools, descriptions, and JSON input schemas.
+   - **Interactive Functional & Latency Testing (`tools/call`):** Invokes individual tools with test payloads, measures execution latency/error rates, and captures traces.
+   - **MCP Security & Red-Team Scanning:** Audits tool descriptions for **tool-poisoning / hidden prompt-injection attacks**, fuzzes tool arguments, and runs **NeMo Guardrails** and **PII Masking** checks across live tool responses.

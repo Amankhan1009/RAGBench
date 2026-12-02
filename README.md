@@ -223,5 +223,12 @@ pytest tests/ -v
 
 ---
 
+## 🔮 Future Scope: Milestone v4.0 — Two-Way MCP Integration *(Planned)*
+
+- **RAGBench as an MCP Server (`stdio` & `/mcp` HTTP/SSE):** Expose `gateway_chat`, `check_guardrails`, `sanitize_pii`, `run_redteam`, and `get_ci_gate_status` as native Model Context Protocol (MCP) tools for AI coding assistants and agent clients (Cursor, Claude Desktop, Windsurf, Antigravity).
+- **External MCP Server Inspector, Tester & Red-Teamer:** Plug in any custom remote MCP server URL (with optional auth headers) to discover & validate `tools/list` schemas, run interactive `tools/call` functional and latency benchmarks, and scan tool descriptions/outputs for tool-poisoning, prompt injections, PII leakage, and guardrail violations.
+
+---
+
 ## 📄 License
 This project is licensed under the MIT License.

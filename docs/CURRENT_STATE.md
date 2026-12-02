@@ -30,5 +30,9 @@
   - Automated GitHub Actions CI/CD pipeline (`.github/workflows/ci.yml`)
 - **Verified Test Suite:** 125 unit, integration, analytics, streaming, ingestion, agent trajectory, webhook, AI Gateway, NeMo guardrails, PII sanitizer, AI red-teaming, enterprise RBAC/audit, and traffic harvester tests passing (100%) + clean TypeScript checks. Complete mathematical specifications documented in [`docs/EVALUATION.md`](EVALUATION.md).
 - **Master Milestone Status:** **Version 1.0, Version 2.0 & Version 3.0 are 100% COMPLETE!** ([`docs/MILESTONES.md`](MILESTONES.md))
+- **Future Scope (Milestone v4.0 — Planned):**
+  - **Two-Way Model Context Protocol (MCP) Integration:**
+    - **RAGBench as an MCP Server:** Expose core RAGBench capabilities (`gateway_chat`, `check_guardrails`, `sanitize_pii`, `run_redteam`, `get_ci_gate_status`) over `stdio` and Streamable HTTP/SSE (`/mcp`) for AI coding assistants and agent clients (Cursor, Claude Desktop, Windsurf, Antigravity).
+    - **External MCP Server Inspector, Tester & Red-Teamer:** Allow users to plug in their own remote MCP server URL (with optional auth headers) so RAGBench can connect as an MCP client to discover and validate `tools/list` schemas, execute interactive `tools/call` functional/latency benchmarks, and run automated security scans (tool-poisoning / hidden prompt-injection detection in tool descriptions, NeMo Guardrails output checks, and PII leakage audits).
 
 
