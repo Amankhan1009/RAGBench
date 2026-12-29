@@ -28,7 +28,7 @@ jobs:
 
       - name: Run Ruff Lint Check
         run: |
-          ruff check src/ tests/ scripts/
+          ruff check src/ tests/ scripts/ alembic/
 
       - name: Run Pytest Test Suite
         env:
